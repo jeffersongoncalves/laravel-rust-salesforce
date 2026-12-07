@@ -2,6 +2,10 @@
 
 # Laravel Rust Salesforce
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-salesforce?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-salesforce/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-salesforce/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-salesforce/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-salesforce?style=flat-square)](LICENSE.md)
+
 [Salesforce](https://www.salesforce.com/) REST API client for [Laravel for Rust](https://laravel.com/rust): SOQL queries, SOSL search and sObject CRUD. Signs in with the OAuth username-password flow, caches the session (token + instance URL) for two hours, and signs in again once when the API answers 401.
 
 Rust port of [jeffersongoncalves/laravel-salesforce](https://github.com/jeffersongoncalves/laravel-salesforce). Same flow and cache key (`salesforce.access_token`); failures are `Err` with Salesforce's status and message.
