@@ -1,5 +1,5 @@
 [package]
-name = "laravel-rust-salesforce"
+name = "jeffersongoncalves-laravel-rust-salesforce"
 version = "0.1.0"
 edition = "2024"
 rust-version = "1.99"
@@ -7,6 +7,9 @@ description = "Salesforce REST API client for Laravel for Rust: SOQL queries, SO
 license = "MIT"
 repository = "https://github.com/jeffersongoncalves/laravel-rust-salesforce"
 keywords = ["laravel", "salesforce", "crm", "soql", "api-client"]
+
+[lib]
+name = "laravel_rust_salesforce"
 
 [dependencies]
 laravel-rust = { version = "0.2.0", default-features = false }
