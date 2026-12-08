@@ -16,7 +16,7 @@ Rust port of [jeffersongoncalves/laravel-salesforce](https://github.com/jefferso
 
 ```toml
 [dependencies]
-laravel-rust-salesforce = { git = "https://github.com/jeffersongoncalves/laravel-rust-salesforce" }
+laravel-rust-salesforce = "0.1"
 ```
 
 ```rust
